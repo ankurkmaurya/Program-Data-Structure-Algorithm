@@ -1,12 +1,13 @@
-package com.ankurmaurya.misc.dp;
+package com.ankurmaurya.dp;
 
-import java.util.Collections;
 import java.util.Set;
 import java.util.TreeSet;
 
-import com.ankurmaurya.misc.utility.Utilities;
+import com.ankurmaurya.dp.utility.Utilities;
 
-public class BestTimetoBuyandSellStockIIIFailed {
+
+
+public class Failed_BestTimetoBuyandSellStockIII {
 
 	private static String a = "";
 	private static String b = "";

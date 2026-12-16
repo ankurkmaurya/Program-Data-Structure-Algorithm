@@ -1,10 +1,12 @@
-package com.ankurmaurya.misc.prefixsum.hashmap;
+package com.ankurmaurya.prefixsum.hashmap;
 
 
 import java.util.HashMap;
 import java.util.Map;
 
-import com.ankurmaurya.misc.utility.Utilities;
+import com.ankurmaurya.prefixsum.utility.Utilities;
+
+
 
 
 

@@ -1,4 +1,4 @@
-package com.ankurmaurya.misc.dp;
+package com.ankurmaurya.dp;
 
 //import com.ankurmaurya.binarysearch.utility.Utilities;
 //

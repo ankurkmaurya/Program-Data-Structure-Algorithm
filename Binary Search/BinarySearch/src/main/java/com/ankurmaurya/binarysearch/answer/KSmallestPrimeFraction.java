@@ -156,7 +156,7 @@ public class KSmallestPrimeFraction {
 		/*
 		 * a[i]/a[j] <= mid 
 		 * 
-		 * a[j] >= a[i]/mid   OR   a[i]/mid <= a[j]
+		 * a[j] >= a[i]/mid  OR  a[i]/mid <= a[j]
 		 * 
 		 */
 		int len = arr.length;

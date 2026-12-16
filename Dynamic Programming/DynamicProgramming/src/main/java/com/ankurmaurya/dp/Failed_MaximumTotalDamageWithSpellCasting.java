@@ -1,11 +1,10 @@
-package com.ankurmaurya.misc.dp;
+package com.ankurmaurya.dp;
 
 import java.util.Arrays;
-import java.util.Comparator;
 import java.util.HashMap;
 import java.util.Map;
 
-import com.ankurmaurya.misc.utility.Utilities;
+import com.ankurmaurya.dp.utility.Utilities;
 
 /*
  * 
@@ -47,7 +46,7 @@ import com.ankurmaurya.misc.utility.Utilities;
  */
 
 
-public class MaximumTotalDamageWithSpellCastingFailed {
+public class Failed_MaximumTotalDamageWithSpellCasting {
 
 	
 	

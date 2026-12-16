@@ -1,7 +1,6 @@
-package com.ankurmaurya.misc.prefixsum;
+package com.ankurmaurya.prefixsum.average;
 
-import com.ankurmaurya.misc.utility.Utilities;
-
+import com.ankurmaurya.prefixsum.utility.Utilities;
 
 /*
  * Minimum Average Difference

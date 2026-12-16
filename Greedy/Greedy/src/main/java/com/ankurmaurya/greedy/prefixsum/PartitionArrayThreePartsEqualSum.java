@@ -1,6 +1,6 @@
-package com.ankurmaurya.misc.prefixsum;
+package com.ankurmaurya.greedy.prefixsum;
 
-import com.ankurmaurya.misc.utility.Utilities;
+import com.ankurmaurya.greedy.utility.Utilities;
 
 /*
  * Partition Array Into Three Parts With Equal Sum
