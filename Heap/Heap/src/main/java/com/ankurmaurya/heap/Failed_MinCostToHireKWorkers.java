@@ -1,4 +1,4 @@
-package com.ankurmaurya.binarysearch.answer;
+package com.ankurmaurya.heap;
 
 
 import java.util.ArrayList;
@@ -7,10 +7,12 @@ import java.util.Collections;
 import java.util.List;
 import java.util.PriorityQueue;
 
-import com.ankurmaurya.binarysearch.utility.Utilities;
+import com.ankurmaurya.heap.utility.Utilities;
 
 
-public class IncompleteMinCostToHireKWorkers {
+
+
+public class Failed_MinCostToHireKWorkers {
 
 	
 	public static void main(String[] args) {

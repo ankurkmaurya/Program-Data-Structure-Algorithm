@@ -54,8 +54,8 @@ import com.ankurmaurya.binarysearch.utility.Utilities;
  */
 
 
-public class IncompleteMaximumTastinessOfCandyBasket {
-
+public class MaximumTastinessOfCandyBasket {
+	
 	
 	public static void main(String[] args) {
 		
@@ -64,7 +64,7 @@ public class IncompleteMaximumTastinessOfCandyBasket {
 		solution(new int[] {13,5,1,8,21,2}, 3, 8);
 		solution(new int[] {1,3,1}, 2, 2);
 		solution(new int[] {7,7,7,7}, 2, 0);
-
+		
 	}
 	
 	
@@ -111,8 +111,14 @@ public class IncompleteMaximumTastinessOfCandyBasket {
 		int candiesCount = 0;
 		
 		System.out.println("Price Diff. - " + priceDiff);
+		/*
+		 * Two pointers to keep track of the candies in the basket whose
+		 * absolute difference is being calculated.
+		 * 
+		 */
 		int fci = 0;
 		int scj = fci + 1;
+		
 		while (scj < price.length) {
 			int diff = Math.abs(price[scj] - price[fci]);
 			if (diff >= priceDiff) {
@@ -121,11 +127,11 @@ public class IncompleteMaximumTastinessOfCandyBasket {
 				fci = scj;
 			}
 			scj++;
-
 		}
 		return candiesCount + 1;
 	}
 	
 }
+
 
 
